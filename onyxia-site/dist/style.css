@@ -16,6 +16,9 @@ h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
 .tabs button[aria-selected='true'] { color: #f1c98b; background: linear-gradient(0deg, #aa722422, transparent); }
 .tabs button[aria-selected='true']::after { content: ''; position: absolute; bottom: -1px; left: 15%; right: 15%; height: 2px; background: #d4a361; }
 :focus-visible { outline: 2px solid #e6b36e; outline-offset: -4px; }
+.signup-button { display: inline-block; max-width: 100%; padding: 15px 24px; margin: 8px 0 16px; border: 1px solid #f1c98b; border-radius: 4px; background: linear-gradient(135deg, #9c5721, #663313); color: #fff0d4; font-size: 16px; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; box-shadow: 0 0 18px #e6a04466, inset 0 0 12px #f1c98b22; transition: box-shadow 180ms ease, background 180ms ease; }
+.signup-button:hover, .signup-button:focus-visible { background: #995321; box-shadow: 0 0 28px #e6a04499, inset 0 0 16px #f1c98b33; }
+.signup-button:focus-visible { outline-offset: 4px; }
 .panel-body { padding: 30px; min-height: 320px; }
 h2 { margin: 0 0 18px; font-size: 28px; color: #f0e1ca; }
 .heading-timezone { font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #70685e; white-space: nowrap; }
