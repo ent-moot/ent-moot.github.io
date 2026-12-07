@@ -19,6 +19,10 @@ h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
 .panel-body { padding: 30px; min-height: 320px; }
 h2 { margin: 0 0 18px; font-size: 28px; color: #f0e1ca; }
 .heading-timezone { font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #70685e; white-space: nowrap; }
+:is(#panel-loot, #panel-requirements) h2 { font-size: 22px; margin-bottom: 12px; }
+:is(#panel-loot, #panel-requirements) ul { margin: 0 0 28px; padding-left: 22px; color: #c3b9ad; font-size: 16px; line-height: 1.8; }
+:is(#panel-loot, #panel-requirements) ul:last-child { margin-bottom: 0; }
+:is(#panel-loot, #panel-requirements) li + li { margin-top: 8px; }
 [role='tabpanel'] > p:not(.eyebrow) { font-size: 16px; line-height: 1.8; color: #c3b9ad; }
 [role='tabpanel'] > p.note { margin-top: 28px; padding-top: 18px; border-top: 1px solid #a78c6426; font-size: 12px; color: #958978; }
 [hidden] { display: none !important; }
