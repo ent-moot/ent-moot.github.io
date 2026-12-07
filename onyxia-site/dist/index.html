@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#120b08">
+<meta name="description" content="Onyxia Elite Pug &middot; raid information, loot rules, main tank, and sign up.">
+<title>Onyxia &middot; Elite Pug</title><link rel="stylesheet" href="style.css?v=3">
+</head><body><main>
+<canvas id="scene" aria-label="Onyxia towers over a lava cavern, her eyes glowing amid drifting smoke and embers" role="img"></canvas>
+<section class="raid-frame" aria-label="Raid details">
+
+<div class="tabs" role="tablist" aria-label="Raid information"><button id="tab-raid" role="tab" aria-selected="true" aria-controls="panel-raid" tabindex="0">Raid Info</button><button id="tab-loot" role="tab" aria-selected="false" aria-controls="panel-loot" tabindex="-1">Loot Rules</button><button id="tab-requirements" role="tab" aria-selected="false" aria-controls="panel-requirements" tabindex="-1">Requirements</button><button id="tab-tank" role="tab" aria-selected="false" aria-controls="panel-tank" tabindex="-1">Main Tank</button><button id="tab-signup" role="tab" aria-selected="false" aria-controls="panel-signup" tabindex="-1">Sign Up</button></div><div class="panel-body"><section id="panel-raid" role="tabpanel" aria-labelledby="tab-raid" tabindex="0">
+<h2>This Thursday at 7:00 PM <small class="heading-timezone">(Server Time)</small></h2>
+<h3 class="raid-detail">Region &amp; Ruleset: <span>EU PvE</span></h3>
+<h3 class="raid-detail">Date: <time datetime="2026-12-10">10th December 2026</time></h3>
+<div class="schedule-heading">
+<h3><label for="timezone">Time</label></h3>
+<span class="timezone-select"><select id="timezone">
+<option value="Europe/Paris" selected>CET - Server Time</option>
+<option value="Europe/London">UK - GMT</option>
+</select></span>
+</div>
+<ul class="schedule" aria-live="polite" aria-atomic="true">
+<li><span class="schedule-time"><time datetime="2026-12-10T20:00:00+01:00">8:00 PM</time> <small class="time-zone">(CET)</small></span><span>Invites start</span></li>
+<li><span class="schedule-time"><time datetime="2026-12-10T20:30:00+01:00">8:30 PM</time> <small class="time-zone">(CET)</small></span><span>Be at the entrance (Dustwallow Marsh)</span></li>
+<li><span class="schedule-time"><time datetime="2026-12-10T20:45:00+01:00">8:45 PM</time> <small class="time-zone">(CET)</small></span><span>Trash pulls start</span></li>
+</ul>
+</section><section id="panel-loot" role="tabpanel" aria-labelledby="tab-loot" tabindex="0" hidden><p class="eyebrow">LOOT RULES</p><h2>The spoils of battle</h2><p>This space will explain how loot is distributed, including rolls, reservations, and class or role priorities.</p><p>Full loot rules will be posted before sign-ups open.</p><p class="note">Placeholder content &middot; Details coming soon</p></section><section id="panel-requirements" role="tabpanel" aria-labelledby="tab-requirements" tabindex="0" hidden><h2>Requirements</h2><p>Gear, preparation, and other raid requirements will be listed here.</p><p class="note">Placeholder content &middot; Details coming soon</p></section><section id="panel-tank" role="tabpanel" aria-labelledby="tab-tank" tabindex="0" hidden><p class="eyebrow">MAIN TANK</p><h2>Hold the line</h2><p>Meet the player leading the charge. Their character, gear, and tanking experience will be featured here.</p><p>Main tank profile coming soon.</p><p class="note">Placeholder content &middot; Details coming soon</p></section><section id="panel-signup" role="tabpanel" aria-labelledby="tab-signup" tabindex="0" hidden><p class="eyebrow">SIGN UP</p><h2>Answer the call</h2><p>Ready to face the broodmother? Sign-up details for the next raid will appear here.</p><p>Character name, class, role, and availability will help us put the group together.</p><p class="note">Placeholder content &middot; Details coming soon</p></section></div></section>
+</main><script type="module" src="scene.js"></script><script type="module" src="tabs.js"></script><script type="module" src="schedule.js"></script></body></html>
