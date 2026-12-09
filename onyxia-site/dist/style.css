@@ -9,7 +9,7 @@ main { min-height: 100svh; padding: clamp(150px, 21vh, 230px) 4vw 6vh; }
 .raid-frame::after { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
 .eyebrow { font-size: 12px; letter-spacing: 2.5px; color: #bd9968; margin: 0 0 13px; }
 h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
-.tabs { display: grid; grid-template-columns: repeat(5, auto); border-top: 1px solid #79604355; border-bottom: 1px solid #79604377; background: #06060844; }
+.tabs { display: grid; grid-template-columns: repeat(6, auto); border-top: 1px solid #79604355; border-bottom: 1px solid #79604377; background: #06060844; }
 .tabs button { position: relative; border: 0; border-right: 1px solid #79604333; background: transparent; color: #b7ac9d; padding: 18px 6px; font: 14px Arial, sans-serif; cursor: pointer; }
 .tabs button:last-child { border-right: 0; }
 .tabs button:hover { color: #f5dfb8; background: #b9884514; }
@@ -22,10 +22,10 @@ h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
 .panel-body { padding: 30px; min-height: 320px; }
 h2 { margin: 0 0 18px; font-size: 28px; color: #f0e1ca; }
 .heading-timezone { font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #70685e; white-space: nowrap; }
-:is(#panel-loot, #panel-requirements, #panel-tank) h2 { font-size: 22px; margin-bottom: 12px; }
-:is(#panel-loot, #panel-requirements, #panel-tank) ul { margin: 0 0 28px; padding-left: 22px; color: #c3b9ad; font-size: 16px; line-height: 1.8; }
-:is(#panel-loot, #panel-requirements, #panel-tank) ul:last-child { margin-bottom: 0; }
-:is(#panel-loot, #panel-requirements, #panel-tank) li + li { margin-top: 8px; }
+:is(#panel-loot, #panel-requirements, #panel-tank, #panel-prep) h2 { font-size: 22px; margin-bottom: 12px; }
+:is(#panel-loot, #panel-requirements, #panel-tank, #panel-prep) ul { margin: 0 0 28px; padding-left: 22px; color: #c3b9ad; font-size: 16px; line-height: 1.8; }
+:is(#panel-loot, #panel-requirements, #panel-tank, #panel-prep) ul:last-child { margin-bottom: 0; }
+:is(#panel-loot, #panel-requirements, #panel-tank, #panel-prep) li + li { margin-top: 8px; }
 [role='tabpanel'] > p:not(.eyebrow) { font-size: 16px; line-height: 1.8; color: #c3b9ad; }
 [role='tabpanel'] > p.note { margin-top: 28px; padding-top: 18px; border-top: 1px solid #a78c6426; font-size: 12px; color: #958978; }
 [hidden] { display: none !important; }
@@ -49,3 +49,6 @@ h2 { margin: 0 0 18px; font-size: 28px; color: #f0e1ca; }
   .tabs button { padding: 17px 12px; white-space: nowrap; }
   .panel-body { min-height: 360px; }
 }
+
+#panel-prep a { color: #f1c98b; text-underline-offset: 3px; }
+#panel-prep a:hover { color: #fff0d4; }
