@@ -3,6 +3,11 @@
 body { margin: 0; }
 main { min-height: 100svh; padding: clamp(150px, 21vh, 230px) 4vw 6vh; }
 #scene { position: fixed; inset: 0; width: 100%; height: 100%; background: url('assets/onyxia.png') center / cover; }
+.raid-message { position: relative; width: 37vw; min-width: 440px; max-width: 660px; margin-bottom: 24px; padding: 30px; border: 1px solid #c29861; background: #181310f2; box-shadow: 0 12px 45px #0005; }
+.raid-message h1 { margin: 0 0 18px; color: #f1c98b; font: 400 clamp(28px, 3vw, 38px)/1.2 Georgia, 'Times New Roman', serif; }
+.raid-message p { margin: 0 0 16px; font-size: 18px; line-height: 1.7; }
+.raid-message p:last-child { margin-bottom: 0; }
+.raid-message strong { color: #fff0d4; }
 .raid-frame { position: relative; width: 37vw; min-width: 440px; max-width: 660px; border: 1px solid #96744c99; background: linear-gradient(135deg, #181719e8, #100f12d6); box-shadow: 0 12px 45px #0005, inset 0 0 0 4px #09090b55; }
 .raid-frame::before, .raid-frame::after { content: ''; position: absolute; width: 28px; height: 28px; pointer-events: none; border-color: #c29861; border-style: solid; }
 .raid-frame::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
@@ -43,7 +48,8 @@ h2 { margin: 0 0 18px; font-size: 28px; color: #f0e1ca; }
 .schedule time { color: #efc68c; white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 760px) {
   main { padding: 43svh 5vw 6vh; }
-  .raid-frame { width: 100%; min-width: 0; max-width: none; }
+  .raid-frame, .raid-message { width: 100%; min-width: 0; max-width: none; }
+  .raid-message { padding: 24px; }
   .panel-body { padding: 24px; }
   .tabs { overflow-x: auto; }
   .tabs button { padding: 17px 12px; white-space: nowrap; }
