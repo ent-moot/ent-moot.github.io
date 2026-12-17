@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080809">
+  <meta name="description" content="Compare battleground Rank Points per hour using queue time, battle time, win rate and Call to Arms bonuses.">
+  <title>Rank Point Calculator</title>
+  <link rel="stylesheet" href="calculator.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-heading">
+      <p class="eyebrow">BATTLEGROUND PLANNER</p>
+      <h1>Rank Point Calculator</h1>
+      <p>Find your best route to the next rank.</p>
+    </header>
+    <section class="battlegrounds" aria-label="Battleground calculators"></section>
+    <section class="frame settings" aria-labelledby="settings-heading">
+      <div class="settings-heading"><div><p class="eyebrow">SHARED ACROSS ALL BATTLEGROUNDS</p><h2 id="settings-heading">Rank Point Settings</h2></div><button type="button" id="reset">Reset points</button></div>
+      <div class="settings-fields">
+        <label>Points per win<input id="win-points" type="number" min="0" step="1" value="100" required></label>
+        <label>Points per loss<input id="loss-points" type="number" min="0" step="1" value="25" required></label>
+        <label>Call to Arms · extra per win<input id="bonus-win" type="number" min="0" step="1" value="50" required></label>
+        <label>Call to Arms · extra per loss<input id="bonus-loss" type="number" min="0" step="1" value="10" required></label>
+      </div>
+      <p class="note">Defaults: 100 / 25 points, or 150 / 35 with Call to Arms. <a href="https://wowforever.vi.ki/how-to-earn-honor-and-rank-points#what-pays-rank-points" target="_blank" rel="noopener noreferrer">Reported match rewards ↗</a></p>
+    </section>
+    <footer>Average points per match × 60 ÷ (queue time + battle time).<br>Estimates cover match rewards only, before weekly caps or quest rewards.</footer>
+  </main>
+  <template id="battleground-template">
+    <article class="frame battleground">
+      <header class="card-heading"><p class="eyebrow">BATTLEGROUND</p><h2></h2></header>
+      <div class="card-controls">
+        <div class="slider-field"><label>Queue Time <output></output><input data-field="queue" type="range" min="0" max="60" step="0.5" value="5"></label></div>
+        <div class="slider-field"><label>Battle Time <output></output><input data-field="battle" type="range" min="1" max="60" step="0.5" value="20"></label></div>
+        <div class="slider-field"><label>Win % <output></output><input data-field="win" type="range" min="0" max="100" step="1" value="50"></label></div>
+        <label class="cta-toggle"><span>Call to Arms<small>Apply bonus rank points</small></span><input data-field="cta" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        <div class="result" aria-live="polite" aria-atomic="true"><p class="result-label">Rank Points / Hour</p><output class="total"></output><p class="match-summary"></p></div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
